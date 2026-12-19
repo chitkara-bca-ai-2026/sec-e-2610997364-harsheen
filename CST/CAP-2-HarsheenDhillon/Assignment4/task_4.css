@@ -1,0 +1,76 @@
+:root { --accent: #813820; }
+
+* { box-sizing: border-box; }
+body {
+  margin: 0 auto;
+  width: min(92%, 850px);
+  background: #f6f5ef;
+  color: #202421;
+  font: 17px/1.55 "Segoe UI", sans-serif;
+  padding: 32px 0 60px;
+}
+header, footer, nav, .options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+header, footer, small {
+  font: bold 13px/1.6 Consolas, monospace;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+header { padding-bottom: 16px; border-bottom: 2px solid; }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid; }
+a { color: inherit; text-underline-offset: 4px; }
+a:hover, small { color: var(--accent); }
+h1 { font: 600 clamp(38px, 7vw, 76px)/1.06 Georgia, serif; letter-spacing: -0.04em; margin: 32px 0 18px; }
+h2 { font-size: 23px; margin: 24px 0 8px; }
+h3, p { margin: 10px 0; }
+p { max-width: 62ch; }
+section, .container { margin-top: 28px; }
+article, form, #result:not(:empty), pre:not(:empty) {
+  background: white;
+  padding: clamp(16px, 3vw, 30px);
+  border-top: 4px solid var(--accent);
+  margin-top: 20px;
+  overflow-wrap: anywhere;
+}
+pre { white-space: pre-wrap; font: 16px/1.8 Consolas, monospace; }
+button, .button {
+  display: inline-block;
+  background: var(--accent);
+  color: white;
+  font: 600 16px "Segoe UI", sans-serif;
+  padding: 12px 20px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+}
+button:hover, .button:hover { background: #222; color: white; }
+input:not([type=radio],[type=checkbox]), select, textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #aaa;
+  font: inherit;
+  margin: 6px 0 14px;
+  background: white;
+}
+input { accent-color: var(--accent); }
+.grid, .form-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(min(100%,210px),1fr));
+  gap: 16px;
+}
+.options { justify-content: flex-start; }
+.error { color: #ad271c; }
+@media(max-width: 530px) {
+  nav { justify-content: flex-start; }
+}
+
+nav { margin: 26px 0 55px; }
+nav strong { font: bold 28px Georgia; color: var(--accent); }
+h1 { font-style: italic; }

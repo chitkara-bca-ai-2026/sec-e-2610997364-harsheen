@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus store | Harsheen Dhillon</title>
+  <link rel="stylesheet" href="task_3.css">
+  <script src="task_3.js" defer></script>
+</head>
+<body>
+  <header>
+    <a href="../index.html">← CAP 2</a>
+    <span>Assignment 03</span>
+  </header>
+  <main>
+    <h1>Campus Shelf</h1>
+    <input id="search" type="search" placeholder="Find a product or category" aria-label="Search products">
+    <nav><button>All</button> <button>Electronics</button> <button>Fashion</button> <button>Accessories</button> <button>Books</button></nav>
+    <h2>Featured products</h2>
+    <div class="grid">
+      <article data-category="Electronics">
+        <img src="item0.webp" alt="Wireless headphones">
+        <small>Electronics</small>
+        <h3>Wireless headphones</h3>
+        <p>₹1499</p>
+        <button>Add to bag</button>
+      </article>
+      <article data-category="Electronics">
+        <div class="icon" aria-hidden="true">⌚</div>
+        <small>Electronics</small>
+        <h3>Smartwatch</h3>
+        <p>₹2499</p>
+        <button>Add to bag</button>
+      </article>
+      <article data-category="Fashion">
+        <div class="icon" aria-hidden="true">👟</div>
+        <small>Fashion</small>
+        <h3>Casual shoes</h3>
+        <p>₹1999</p>
+        <button>Add to bag</button>
+      </article>
+      <article data-category="Accessories">
+        <div class="icon" aria-hidden="true">🎒</div>
+        <small>Accessories</small>
+        <h3>Backpack</h3>
+        <p>₹999</p>
+        <button>Add to bag</button>
+      </article>
+      <article data-category="Electronics">
+        <img src="item4.webp" alt="Laptop">
+        <small>Electronics</small>
+        <h3>Laptop</h3>
+        <p>₹45999</p>
+        <button>Add to bag</button>
+      </article>
+      <article data-category="Books">
+        <div class="icon" aria-hidden="true">📚</div>
+        <small>Books</small>
+        <h3>Book set</h3>
+        <p>₹599</p>
+        <button>Add to bag</button>
+      </article>
+    </div>
+    <p id="empty" hidden>No matches. Try another category.</p>
+    <p id="bag" role="status">Your bag is empty.</p>
+    <button id="clear">Empty bag</button>
+  </main>
+  <footer>
+    <span>Harsheen Dhillon</span>
+    <a href="../Assignment4/task_4.html">Next assignment →</a>
+  </footer>
+</body>
+</html>

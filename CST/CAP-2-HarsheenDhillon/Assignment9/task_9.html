@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grade calculator | Harsheen Dhillon</title>
+  <link rel="stylesheet" href="task_9.css">
+  <script src="task_9.js" defer></script>
+</head>
+<body>
+  <header>
+    <a href="../index.html">← CAP 2</a>
+    <span>Assignment 09</span>
+  </header>
+  <main>
+    <div class="container">
+        <h1>Grade calculator</h1>
+        <p>Enter marks out of 100. The passing score for this exercise is 40.</p>
+        <label for="studentName">Name</label>
+        <input
+            type="text"
+            id="studentName"
+            placeholder="Enter Student Name"
+        >
+        <br>
+        <label for="marks">Marks</label>
+        <input type="number"
+            id="marks"
+            placeholder="Enter Marks (0-100)"
+            min="0"
+            max="100"
+        >
+        <br>
+        <button onclick="calculateGrade()">
+            Calculate Grade
+        </button>
+        <div id="result"></div>
+    </div>
+  </main>
+  <footer>
+    <span>Harsheen Dhillon</span>
+    <a href="../Assignment10/task_10.html">Next assignment →</a>
+  </footer>
+</body>
+</html>

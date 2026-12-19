@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Semester report | Harsheen Dhillon</title>
+  <link rel="stylesheet" href="task_10.css">
+  <script src="task_10.js" defer></script>
+</head>
+<body>
+  <header>
+    <a href="../index.html">← CAP 2</a>
+    <span>Assignment 10</span>
+  </header>
+  <main>
+    <h1>Semester report</h1>
+    <div class="container">
+        <form id="studentForm">
+            <h2>Student Details</h2>
+            <div class="form-section">
+                <div class="form-group">
+                    <label for="studentName">Student Name</label>
+                    <input type="text" id="studentName"
+                        placeholder="Enter student name" required>
+                </div>
+                <div class="form-group">
+                    <label for="studentID">Student ID</label>
+                    <input type="number" id="studentID"
+                        placeholder="Enter student ID"
+                        min="1" required>
+                </div>
+                <div class="form-group">
+                    <label for="course">Select Course</label>
+                    <select id="course" required>
+                        <option value="">Choose Course</option>
+                        <option value="BCA">BCA</option>
+                        <option value="B.Tech">B.Tech</option>
+                        <option value="BBA">BBA</option>
+                        <option value="B.Sc">B.Sc</option>
+                    </select>
+                </div>
+            </div>
+            <h2>Gender</h2>
+            <div class="options">
+                <label>
+                    <input type="radio" name="gender"
+                        value="Male" checked>
+                    Male
+                </label>
+                <label>
+                    <input type="radio" name="gender"
+                        value="Female">
+                    Female
+                </label>
+                <label>
+                    <input type="radio" name="gender"
+                        value="Other">
+                    Other
+                </label>
+            </div>
+            <h2>Subjects (all three required)</h2>
+            <div class="options">
+                <label>
+                    <input type="checkbox" name="subject"
+                        value="Python" checked>
+                    Python
+                </label>
+                <label>
+                    <input type="checkbox" name="subject"
+                        value="Mathematics" checked>
+                    Mathematics
+                </label>
+                <label>
+                    <input type="checkbox" name="subject"
+                        value="Computer Science" checked>
+                    Computer Science
+                </label>
+            </div>
+            <h2>Enter Subject Marks</h2>
+            <div class="form-section">
+                <div class="form-group">
+                    <label for="pythonMarks">Python Marks</label>
+                    <input type="number" id="pythonMarks"
+                        placeholder="Enter marks"
+                        min="0" max="100" required>
+                </div>
+                <div class="form-group">
+                    <label for="mathMarks">Mathematics Marks</label>
+                    <input type="number" id="mathMarks"
+                        placeholder="Enter marks"
+                        min="0" max="100" required>
+                </div>
+                <div class="form-group">
+                    <label for="csMarks">Computer Science Marks</label>
+                    <input type="number" id="csMarks"
+                        placeholder="Enter marks"
+                        min="0" max="100" required>
+                </div>
+            </div>
+            <button type="submit">Calculate Academic Performance</button>
+        </form>
+        <div id="result">
+            <h2>Academic Performance Report</h2>
+            <div id="report"></div>
+        </div>
+    </div>
+  </main>
+  <footer>
+    <span>Harsheen Dhillon</span>
+    <a href="../index.html">All assignments →</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Restaurant Menu</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: rgba(255, 255, 255, 0.93);
+            max-width: 900px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 15px;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkred;
+        }
+
+        h2 {
+            color: #a33b16;
+            border-bottom: 2px solid #f0c9a5;
+            padding-bottom: 5px;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        li {
+            margin: 8px 0;
+        }
+
+        .food-images {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .food-images img {
+            width: 250px;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 3px solid #e7b68b;
+        }
+
+        footer {
+            text-align: center;
+            color: darkred;
+            font-weight: bold;
+            margin-top: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1> My Restaurant Menu </h1>
+
+    <!-- Introduction -->
+    <h2>Introduction</h2>
+
+    <p>
+        Welcome to Food Paradise Restaurant! We serve delicious food
+        prepared with fresh ingredients, traditional spices, and lots
+        of love. Our menu includes tasty starters, mouth-watering main
+        courses, and delightful desserts. Visit us to enjoy a wonderful
+        dining experience with your family and friends.
+    </p>
+
+    <!-- Starters -->
+    <h2>Starters</h2>
+
+    <ul>
+        <li>Tomato Soup</li>
+        <li>Paneer Tikka</li>
+        <li>Spring Rolls</li>
+        <li>French Fries</li>
+        <li>Garlic Bread</li>
+    </ul>
+
+    <!-- Main Course -->
+    <h2>Main Course</h2>
+
+    <ol>
+        <li>Paneer Butter Masala</li>
+        <li>Dal Makhani</li>
+        <li>Vegetable Biryani</li>
+        <li>Chole Bhature</li>
+        <li>Veg Fried Rice</li>
+    </ol>
+
+    <!-- Categories with Nested List -->
+    <h2>Food Categories</h2>
+
+    <ul>
+        <li>Vegetarian
+            <ul>
+                <li>Paneer Dishes</li>
+                <li>Rice and Biryani</li>
+                <li>Indian Breads</li>
+            </ul>
+        </li>
+
+        <li>Fast Food
+            <ul>
+                <li>Burgers</li>
+                <li>Pizza</li>
+                <li>Sandwiches</li>
+            </ul>
+        </li>
+
+        <li>Desserts
+            <ul>
+                <li>Chocolate Cake</li>
+                <li>Ice Cream</li>
+                <li>Gulab Jamun</li>
+            </ul>
+        </li>
+    </ul>
+
+    <!-- Food Images -->
+    <h2>Our Delicious Food Gallery</h2>
+
+    <div class="food-images">
+
+        <img
+            src="https://images.unsplash.com/photo-1547592180-85f173990554?w=500"
+            alt="Fresh and colorful salad">
+
+        <img
+            src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500"
+            alt="Delicious pizza">
+
+        <img
+            src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=500"
+            alt="Indian curry">
+
+        <img
+            src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=500"
+            alt="Sweet dessert">
+
+        <img
+            src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500"
+            alt="Tasty burger">
+
+    </div>
+
+    <footer>
+        Thank You for Visiting Food Paradise! ❤️
+    </footer>
+
+</div>
+
+</body>
+</html>
